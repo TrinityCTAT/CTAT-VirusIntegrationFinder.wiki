@@ -1,4 +1,4 @@
-# Virus Integration Finder
+# CTAT - Virus Integration Finder (VIF)
 
 VirusIntegrationFinder (VIF) is a module of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki) and used to identify virus insertion sites within the human genome.  VIF leverages the [STAR aligner](https://github.com/alexdobin/STAR) to identify chimeric NGS read alignments involving the human genome and a database of viral sequences. 
 
