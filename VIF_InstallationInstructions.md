@@ -9,7 +9,7 @@ Besides having the CTAT genome lib unpacked and the matching version of STAR ins
 - via Singularity (see below)
 
 
-Docker
+# Docker
 <img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=200 />
 
 We provide a Docker image that contains all software pre-installed for running ctat-VIF and it's available here: 
