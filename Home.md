@@ -62,6 +62,13 @@ The total counts are plotted as 'vif.insertion_site_candidates.genome_plot.png' 
 
 Of course, if there are few reads supporting an insertion site, the evidence is very weak and it could be just noise. High read counts are more likely to correspond to valid insertion sites - but examine the reads in the interactive genomics viewer to ensure (shown below).
 
+## Virus Insertion Viewer
+
+An interactive igv-reports html file 'vif.html' is included for navigating the read alignment evidence supporting each insertion site. Simply open the html file in your web browser and begin navigating.
+
+At the top of the page you'll have the data table above. Just click on an entry of interest and it will provide the corresponding region in the web-based IGV panel like so:
+
+<img src="images/VIF_insertion_example.png" alt="VIF_insertion_example" />
 
 
 
