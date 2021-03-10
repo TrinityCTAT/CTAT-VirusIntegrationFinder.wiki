@@ -87,7 +87,7 @@ HPV16  7906    4546    466
 
 The 'vif.virus.igvjs.html' provides an interactive igv-reports view, tabulating the counts of reads per virus above, and yielding the IGV view for the entry you select, such as below:
 
-<img src="virus_genome_view.png" alt="virus_genome_view" />
+<img src="images/virus_genome_view.png" alt="virus_genome_view" />
 
 
 
