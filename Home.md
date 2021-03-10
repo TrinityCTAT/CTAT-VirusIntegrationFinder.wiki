@@ -56,8 +56,13 @@ The coordinates and orientation of the virus fragment are indicated. The 'prelim
 
 The split reads represent those individual reads that align partly to the human genome and partly to the viral genome.  Spanning reads are paired-ends where one read maps entirely to the human genome and the other entirely to the viral genome and bridge the insertion site.
 
+The total counts are plotted as 'vif.insertion_site_candidates.genome_plot.png' and as shown below:
  
 <img src="images/genome_wide_abundance.png" alt="genome_wide_abundance.png" />
+
+Of course, if there are few reads supporting an insertion site, the evidence is very weak and it could be just noise. High read counts are more likely to correspond to valid insertion sites - but examine the reads in the interactive genomics viewer to ensure (shown below).
+
+
 
 
 # Acknowledgements
