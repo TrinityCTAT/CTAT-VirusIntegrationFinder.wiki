@@ -32,6 +32,17 @@ ctat-VIF.py --left_fq reads_1.fastq \
 
 
 
+# ctat-VIF Outputs
+
+ctat-VIF includes tab-delimited summaries of counts of reads corresponding to the virus insertion sites, counts of reads mapping to the different viral genome targets, and various plots and interactive genome views for interrogating these data.  Outputs are detailed below, all based on the [included sample data](https://github.com/broadinstitute/CTAT-VirusIntegrationFinder/tree/master/testing).
+
+## Virus insertion site candidates and read counts
+
+```
+
+
+```
+
 
 
 # Acknowledgements
