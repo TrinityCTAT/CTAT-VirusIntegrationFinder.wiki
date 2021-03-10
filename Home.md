@@ -1,16 +1,36 @@
-# CTAT - Virus Integration Finder (VIF)
+# CTAT - Virus Integration Finder (ctat-VIF)
 
-VirusIntegrationFinder (VIF) is a module of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki) and used to identify virus insertion sites within the human genome.  VIF leverages the [STAR aligner](https://github.com/alexdobin/STAR) to identify chimeric NGS read alignments involving the human genome and a database of viral sequences. 
+VirusIntegrationFinder (ctat-VIF) is a module of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki) and used to identify virus insertion sites within the human genome.  VIF leverages the [STAR aligner](https://github.com/alexdobin/STAR) to identify chimeric NGS read alignments involving the human genome and a database of viral sequences. 
 
-VIF operates to:
+ctat-VIF operates to:
 - capture evidence of virus-matching reads (consistent with an infection)
 - identify and quantify evidence for viral insertion sites in the human genome
 - provide interactive visualizations for evidence of virus-mapped reads and virus insertion sites
 
 
-# Obtaining and Installing VirusIntegrationFinder (VIF)
+# Obtaining and Installing VirusIntegrationFinder (ctat-VIF)
 
 See [VIF Installation Instructions wiki page](VIF_InstallationInstructions) for details. 
+
+
+#  Running ctat-VIF
+
+ctat-VIF requires as input Illumina NGS reads, which can be DNA-seq or RNA-seq, a [CTAT genome lib](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/), and a user-supplied fasta-formatted file of candidate viral sequences.
+
+The simplest execution would be:
+
+```
+ctat-VIF.py --left_fq reads_1.fastq \
+            --right_fq reads_2.fastq \
+            --genome_lib_dir /path/to/ctat_genome_lib_dir \
+            --viral_db_fasta viruses.fasta
+```
+
+>If viral genome annotations are available in gtf format, they can also be supplied as input via the --viral_db_gtf parameter.
+
+>run 'ctat-VIF.py --help' for full usage info.
+
+
 
 
 
