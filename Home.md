@@ -34,14 +34,29 @@ ctat-VIF.py --left_fq reads_1.fastq \
 
 # ctat-VIF Outputs
 
-ctat-VIF includes tab-delimited summaries of counts of reads corresponding to the virus insertion sites, counts of reads mapping to the different viral genome targets, and various plots and interactive genome views for interrogating these data.  Outputs are detailed below, all based on the [included sample data](https://github.com/broadinstitute/CTAT-VirusIntegrationFinder/tree/master/testing).
+ctat-VIF includes tab-delimited summaries of counts of reads corresponding to the virus insertion sites, counts of reads mapping to the different viral genome targets, and various plots and interactive genome views for interrogating these data.  Outputs are detailed below, all based on the [included sample data](https://github.com/broadinstitute/CTAT-VirusIntegrationFinder/tree/master/testing) and involve human papillomavirus (HPV).
 
 ## Virus insertion site candidates and read counts
 
+Output file 'vif.insertion_site_candidates.tsv' contains the following insertion site candidates in tab-delimited format and described below:
+
+```
+chrA   coordA     orientA  chrB   coordB     orientB  prelim.primary_brkpt_type  prelim.total  split  span  total
+chr11  117344940  +        HPV16  1215       +        Split                      117           33     79    112
+chr18  73320805   +        HPV16  7409       -        Split                      168           31     72    103
+chr6   64935774   +        HPV16  4034       -        Split                      177           30     70    100
+HPV16  4029       +        chr3   937922     +        Split                      1             0      0     0
+HPV16  1215       -        chr11  108577428  +        Split                      1             0      0     0
+chr2   32018732   +        HPV16  1215       +        Split                      1             0      0     0
+chr1   218562612  +        HPV16  1215       +        Split                      1             0      0     0
+
 ```
 
+The coordinates and orientation of the virus fragment are indicated. The 'prelim' columns represent preliminary counts of reads (see algorithmic details below), and the final tally of evidence reads are in the final columns.  
 
-```
+The split reads represent those individual reads that align partly to the human genome and partly to the viral genome.  Spanning reads are paired-ends where one read maps entirely to the human genome and the other entirely to the viral genome and bridge the insertion site.
+
+ 
 
 
 
