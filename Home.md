@@ -70,6 +70,10 @@ At the top of the page you'll have the data table above. Just click on an entry 
 
 <img src="images/VIF_insertion_example.png" alt="VIF_insertion_example" />
 
+The region of the human chromosome at the putative site of virus insertion is shown along with the reads aligning as split or spanning reads and providing evidence.
+
+>beware of low complexity alignments that could be red-herrings...  Such regions will be flagged in a future software release.
+
 
 
 # Acknowledgements
