@@ -10,7 +10,7 @@ VIF operates to:
 
 # Obtaining and Installing VirusIntegrationFinder (VIF)
 
-See [VIF Installation Instructions wiki page](VIF_Installation)Instructions) for details. 
+See [VIF Installation Instructions wiki page](VIF_InstallationInstructions) for details. 
 
 
 
