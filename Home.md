@@ -74,6 +74,23 @@ The region of the human chromosome at the putative site of virus insertion is sh
 
 >beware of low complexity alignments that could be red-herrings...  Such regions will be flagged in a future software release.
 
+## Virus Infection Evidence Viewer
+
+Even if there isn't strong evidence for virus insertions, we can still detect reads aligning to the target virus sequences and provide interactive visualizations.
+
+File 'vif.virus_read_counts_summary.tsv' contains a tab-delimited summary of read counts corresponding to each viral genome:
+
+```
+virus  seqlen  mapped  chim_reads
+HPV16  7906    4546    466
+```
+
+The 'vif.virus.igvjs.html' provides an interactive igv-reports view, tabulating the counts of reads per virus above, and yielding the IGV view for the entry you select, such as below:
+
+<img src="virus_genome_view.png" alt="virus_genome_view" />
+
+
+
 
 
 # Acknowledgements
