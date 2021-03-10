@@ -1,9 +1,16 @@
 # Virus Integration Finder
 
-VirusIntegrationFinder (VIF) is a module of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki) and used to identify virus insertion sites within the human genome.  VIF leverages the [STAR aligner](https://github.com/alexdobin/STAR) to identify chimeric read alignments involving the human genome and a database of viral sequences. 
+VirusIntegrationFinder (VIF) is a module of the [Trinity Cancer Transcriptome Analysis Toolkit](https://github.com/NCIP/Trinity_CTAT/wiki) and used to identify virus insertion sites within the human genome.  VIF leverages the [STAR aligner](https://github.com/alexdobin/STAR) to identify chimeric NGS read alignments involving the human genome and a database of viral sequences. 
+
+VIF operates to:
+- capture evidence of virus-matching reads (consistent with an infection)
+- identify and quantify evidence for viral insertion sites in the human genome
+- provide interactive visualizations for evidence of virus-mapped reads and virus insertion sites
 
 
+# Obtaining and Installing VirusIntegrationFinder (VIF)
 
+See [VIF Installation Instructions wiki page](VIF_Installation)Instructions) for details. 
 
 
 
