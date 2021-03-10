@@ -57,7 +57,7 @@ The coordinates and orientation of the virus fragment are indicated. The 'prelim
 The split reads represent those individual reads that align partly to the human genome and partly to the viral genome.  Spanning reads are paired-ends where one read maps entirely to the human genome and the other entirely to the viral genome and bridge the insertion site.
 
  
-
+<img src="images/genome_wide_abundance.png" alt="genome_wide_abundance.png" />
 
 
 # Acknowledgements
