@@ -30,6 +30,8 @@ ctat-VIF.py --left_fq reads_1.fastq \
 
 >run 'ctat-VIF.py --help' for full usage info.
 
+>STAR alignment step involved here generally requires around 45 GB RAM. 
+
 
 
 # ctat-VIF Outputs
