@@ -1,4 +1,12 @@
-# Human Virus Database Preparation
+# Preparing CTAT-VIF Genome and Virus Resources
+
+
+
+
+
+# How the virus database fasta was originally compiled:
+
+>Nothing to do here wrt setting up CTAT-VIF... just info on how the above virus fasta file was constructed.
 
 Below is documentation on how we created the virus database that's used with CTAT-VirusIntegrationFinder (CTAT-VIF).
 
