@@ -31,8 +31,7 @@ Sequences having at least 90% of their sequence length masked by the above were 
 ```
 CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py \
      Virus_db_Dec072021.nonUnq100bMsk.fasta 0.9 \
-    > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta \
-    2>Virus_db.nonUnq100bMsk.filt90.fasta.log
+    > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta
 ```
 
 This final fasta file was renamed as 'virus_db.fasta' and is included as part of supplementary data resources to be used with CTAT-VIF.
