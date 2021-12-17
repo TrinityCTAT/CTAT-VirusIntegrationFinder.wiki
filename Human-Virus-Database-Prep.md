@@ -22,14 +22,15 @@ To exclude additional occurrences of non-unique stretches of sequence (that woul
 
 ```
 CTAT-VirusIntegrationFinder/util/misc/mask_nonunique_kmers_except_first_occurrence.py \
-    Virus_db_Dec072021.fasta 100 \
+    human_viruses.fasta 100 \
     > Virus_db.nonUnq100bMsk.fasta
 ```
 
 Sequences having at least 90% of their sequence length masked by the above were removed from the database like so:
 
 ```
-CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py Virus_db_Dec072021.nonUnq100bMsk.fasta 0.9 \
+CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py \
+     Virus_db_Dec072021.nonUnq100bMsk.fasta 0.9 \
     > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta \
     2>Virus_db.nonUnq100bMsk.filt90.fasta.log
 ```
