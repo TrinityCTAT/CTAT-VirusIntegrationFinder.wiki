@@ -1,0 +1,31 @@
+# Human Virus Database Preparation
+
+Below is documentation on how we created the virus database that's used with CTAT-VirusIntegrationFinder (CTAT-VIF).
+
+Human viruses were downloaded from http://www.virusite.org
+
+The list of human viruses were downloaded with parameter setting 'group=human' as file 'human_viruses.list.csv'.
+
+All virus sequences from virusite.org were downloaded as 'genomes.fasta'
+
+and then the subset of human viruses were extracted via:
+
+```
+CTAT-VirusIntegrationFinder/util/misc/extract_human_viruses.py | perl -lane 's/_complete_(sequence|genome)//; s/refseq_//; print;' >  human_viruses.fasta 
+```
+
+We prepended 143 HPV sequences to this fasta file as obtained from collaborating researchers.
+
+To exclude additional occurrences of non-unique stretches of sequence (that would otherwise confound uniq chimeric read detection), were masked additional occurrences like so - requiring that every stretch of 100 basepairs is uniquely represented by sequences in the fasta file and additional found occurrences are masked with N characters:
+
+```
+CTAT-VirusIntegrationFinder/util/misc/mask_nonunique_kmers_except_first_occurrence.py Virus_db_Dec072021.fasta 100 > Virus_db.nonUnq100bMsk.fasta
+```
+
+Sequences having at least 90% of their sequence length masked by the above were removed from the database like so:
+
+```
+CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py Virus_db_Dec072021.nonUnq100bMsk.fasta 0.9 > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta 2>Virus_db.nonUnq100bMsk.filt90.fasta.log
+```
+
+This final fasta file was renamed as 'virus_db.fasta' and is included as part of supplementary data resources to be used with CTAT-VIF.
