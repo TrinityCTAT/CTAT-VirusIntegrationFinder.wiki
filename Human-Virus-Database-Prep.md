@@ -34,4 +34,4 @@ CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py \
     > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta
 ```
 
-This final fasta file was renamed as 'virus_db.fasta' and is included as part of supplementary data resources to be used with CTAT-VIF.
+This final fasta file was renamed as [virus_db.fasta](/seq/RNASEQ/public_ftp/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT) and is included as part of supplementary data resources to be used with CTAT-VIF.
