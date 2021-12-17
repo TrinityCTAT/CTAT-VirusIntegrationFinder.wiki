@@ -2,7 +2,7 @@
 
 ctat-VIF leverages genome resources packaged as the CTAT genome library and built according to specific versions of the STAR Aligner.  See the [CTAT genome lib software compatibility matrix](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix) for access to genome libs and matching versions of STAR.
 
-See instructions on [Human-Virus-Database-Prep] for integrating viral genome resources needed into the CTAT genome library.
+See instructions on [Human-Virus-Database-Prep](Human-Virus-Database-Prep) for integrating viral genome resources needed into the CTAT genome library.
 
 After having the CTAT genome lib unpacked, the viral resource supplements integraged, and the matching version of STAR installed, there's little else needed beyond the ctat-VIF software itself, which can be run in one of three ways - but know that Docker or Singularity are preferred since they come with everything you might need:
 
