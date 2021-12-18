@@ -2,7 +2,7 @@
 
 >This assumes that you have already installed your chosen [CTAT Genome Library](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix).
 
-Obtain our customized human virus database: [virus_db.fasta](/seq/RNASEQ/public_ftp/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.fasta)
+Obtain our customized human virus database: [virus_db.fasta](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.fasta)
 
 Install the virus database into the CTAT genome library using the utility included in the CTAT-VirusIntegrationFinder software package like so:
 
@@ -57,4 +57,4 @@ CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py \
     > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta
 ```
 
-This final fasta file was renamed as [virus_db.fasta](/seq/RNASEQ/public_ftp/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT) and is included as part of supplementary data resources to be used with CTAT-VIF.
+This final fasta file was renamed as [virus_db.fasta]( https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/) and is included as part of supplementary data resources to be used with CTAT-VIF.
