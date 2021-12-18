@@ -14,7 +14,7 @@ CTAT-VirusIntegrationFinder/prep_genome_lib/ctat-vif-lib-integration.py \
 
 ```
 
-Once the above process completes, you'll find a VIF/ subdirectory in your CTAT genome library that contains the viral fasta database and a STAR index that combines the human genome with the viral database.  These additional resources will be leverage by ctat-vif in addition to those provided as part of the standard ctat genome library.
+Once the above process completes, you'll find a VIF/ subdirectory in your CTAT genome library that contains the viral fasta database and a STAR index that combines the human genome with the viral database.  These additional resources will be leverage by ctat-vif in addition to those provided as part of the standard CTAT genome library.
 
 
 
