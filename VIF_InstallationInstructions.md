@@ -31,8 +31,7 @@ ctat-VIF could be run like so via Docker:
         /usr/local/bin/ctat-VIF.py \
         --left_fq /data/reads_1.fastq.gz \
         --right_fq /data/reads_2.fastq.gz \
-        --genome_lib_dir /data/ctat_genome_lib_build_dir \
-        --viral_db_fasta /data/viruses.fasta
+        --genome_lib_dir /data/ctat_genome_lib_build_dir
        
 
 # Singularity
@@ -47,8 +46,7 @@ singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
         /usr/local/bin/ctat-VIF.py \
         --left_fq /data/reads_1.fastq.gz \
         --right_fq /data/reads_2.fastq.gz \
-        --genome_lib_dir /data/ctat_genome_lib_build_dir \
-        --viral_db_fasta /data/viruses.fasta
+        --genome_lib_dir /data/ctat_genome_lib_build_dir
        
 ```
 
