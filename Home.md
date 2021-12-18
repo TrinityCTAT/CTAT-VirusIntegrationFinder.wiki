@@ -25,8 +25,6 @@ ctat-VIF.py --left_fq reads_1.fastq \
             --genome_lib_dir /path/to/ctat_genome_lib_dir 
 ```
 
->If viral genome annotations are available in gtf format, they can also be supplied as input via the --viral_db_gtf parameter.
-
 >run 'ctat-VIF.py --help' for full usage info.
 
 >STAR alignment step involved here generally requires around 45 GB RAM. 
