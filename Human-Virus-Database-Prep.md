@@ -1,10 +1,25 @@
 # Preparing CTAT-VIF Genome and Virus Resources
 
+>This assumes that you have already installed your chosen [CTAT Genome Library](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix).
+
+Obtain our customized human virus database: [virus_db.fasta](/seq/RNASEQ/public_ftp/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.fasta)
+
+Install the virus database into the CTAT genome library using the utility included in the CTAT-VirusIntegrationFinder software package like so:
+
+```
+CTAT-VirusIntegrationFinder/prep_genome_lib/ctat-vif-lib-integration.py \
+    --virus_db virus_db.fasta \
+    --genome_lib_dir /path/to/your/ctat_genome_lib_base_dir \
+    --CPU 4 # use however many threads you'd like for the STAR index build process.
+
+```
+
+Once the above process completes, you'll find a VIF/ subdirectory in your CTAT genome library that contains the viral fasta database and a STAR index that combines the human genome with the viral database.  These additional resources will be leverage by ctat-vif in addition to those provided as part of the standard ctat genome library.
 
 
 
 
-# How the virus database fasta was originally compiled:
+# Background Info:  How the virus database fasta was originally compiled
 
 >Nothing to do here wrt setting up CTAT-VIF... just info on how the above virus fasta file was constructed.
 
