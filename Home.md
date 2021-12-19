@@ -20,12 +20,12 @@ ctat-VIF requires as input Illumina NGS reads, which can be DNA-seq or RNA-seq, 
 The simplest execution would be:
 
 ```
-ctat-VIF.py --left_fq reads_1.fastq \
+ctat-vif --left_fq reads_1.fastq \
             --right_fq reads_2.fastq \
             --genome_lib_dir /path/to/ctat_genome_lib_dir 
 ```
 
->run 'ctat-VIF.py --help' for full usage info.
+>run 'ctat-vif --help' for full usage info.
 
 >STAR alignment step involved here generally requires around 45 GB RAM. 
 
