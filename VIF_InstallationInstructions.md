@@ -15,7 +15,7 @@ After having the CTAT genome lib unpacked, the viral resource supplements integr
 <img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/docker_logo.svg" width=200 />
 
 We provide a Docker image that contains all software pre-installed for running ctat-VIF and it's available here: 
-https://hub.docker.com/r/trinityctat/ctat_vif
+https://hub.docker.com/r/trinityctat/ctat_vif/tags?page=1&ordering=last_updated
 
 If you have docker installed, you can pull the image like so:
 
