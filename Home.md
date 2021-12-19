@@ -89,7 +89,19 @@ The 'vif.virus.igvjs.html' provides an interactive igv-reports view, tabulating 
 <img src="images/virus_genome_view.png" alt="virus_genome_view" />
 
 
+## Questions, comments, etc?
 
+Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
+
+## Funding
+
+Trinity CTAT is funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
+
+Our efforts related to building a Trinity Cancer Transcriptome Analysis Toolkit are described in this Youtube screencast:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=9ky5NwV45qY" target="_blank">
+<img src="http://img.youtube.com/vi/9ky5NwV45qY/0.jpg" 
+alt="Trinity CTAT on Youtube" width="240" height="180" border="10" /></a>
 
 
 # Acknowledgements
