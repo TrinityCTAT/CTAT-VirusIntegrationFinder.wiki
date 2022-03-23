@@ -21,8 +21,10 @@ The simplest execution would be:
 
 ```
 ctat-vif --left_fq reads_1.fastq \
-            --right_fq reads_2.fastq \
-            --genome_lib_dir /path/to/ctat_genome_lib_dir 
+         --right_fq reads_2.fastq \
+         --sample_id my_sample_name \
+         -O output_directory \
+         --genome_lib_dir /path/to/ctat_genome_lib_dir 
 ```
 
 >run 'ctat-vif --help' for full usage info.
