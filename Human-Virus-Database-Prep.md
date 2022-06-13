@@ -2,13 +2,13 @@
 
 >This assumes that you have already installed your chosen [CTAT Genome Library](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix).
 
-Obtain our customized human virus database: [virus_db.fasta](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.fasta)
+Obtain our customized human virus database: [virus_db.nr.fasta](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.nr.fasta)
 
 Install the virus database into the CTAT genome library using the utility included in the CTAT-VirusIntegrationFinder software package like so:
 
 ```
 CTAT-VirusIntegrationFinder/prep_genome_lib/ctat-vif-lib-integration.py \
-    --virus_db virus_db.fasta \
+    --virus_db virus_db.nr.fasta \
     --genome_lib_dir /path/to/your/ctat_genome_lib_base_dir \
     --CPU 4 # use however many threads you'd like for the STAR index build process.
 
