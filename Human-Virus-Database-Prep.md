@@ -41,20 +41,17 @@ CTAT-VirusIntegrationFinder/util/misc/extract_human_viruses.py | \
 
 We prepended 143 HPV sequences to this fasta file as obtained from collaborating researchers.
 
-To exclude additional occurrences of non-unique stretches of sequence (that would otherwise confound uniq chimeric read detection), were masked additional occurrences like so - requiring that every stretch of 100 basepairs is uniquely represented by sequences in the fasta file and additional found occurrences are masked with N characters:
+To exclude additional occurrences of non-unique virus entries, we removed the redundant entries using cd-hit, and preferentially retained our HPV-labeled entries over the virussite entries.
+
 
 ```
-CTAT-VirusIntegrationFinder/util/misc/mask_nonunique_kmers_except_first_occurrence.py \
-    human_viruses.fasta 100 \
-    > Virus_db.nonUnq100bMsk.fasta
+cd-hit-est -i virus_db.fasta -o virus_db.fasta.cdhit -c .98 -d 0 
+
+select_cluster_rep_HPV_pref.py > accs.selected
+
+acc_to_FASTA_file.pl accs.selected virus_db.fasta > virus_db.nr.fasta
 ```
 
-Sequences having at least 90% of their sequence length masked by the above were removed from the database like so:
 
-```
-CTAT-VirusIntegrationFinder/util/misc/filter_by_fraction_masked.py \
-     Virus_db_Dec072021.nonUnq100bMsk.fasta 0.9 \
-    > Virus_db_Dec072021.nonUnq100bMsk.filt90.fasta
-```
 
-This final fasta file was renamed as [virus_db.fasta]( https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/) and is included as part of supplementary data resources to be used with CTAT-VIF.
+This final virus fasta file was named as [virus_db.nr.fasta]( https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/) and is included as part of supplementary data resources to be used with CTAT-VIF.
