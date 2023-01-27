@@ -12,6 +12,16 @@ CTAT-VirusIntegrationFinder/prep_genome_lib/ctat-vif-lib-integration.py \
     --genome_lib_dir /path/to/your/ctat_genome_lib_base_dir \
     --CPU 4 # use however many threads you'd like for the STAR index build process.
 
+
+(or if running Singularity):
+
+singularity exec -e -B `pwd` -B /path/to/your/ctat_genome_lib_base_dir ctat_vif.simg \
+    /usr/local/bin/prep_genome_lib/ctat-vif-lib-integration.py \
+    --virus_db virus_db.nr.fasta \
+    --genome_lib_dir /path/to/your/ctat_genome_lib_base_dir \
+    --CPU 4 
+
+
 ```
 
 Once the above process completes, you'll find a VIF/ subdirectory in your CTAT genome library that contains the viral fasta database and a STAR index that combines the human genome with the viral database.  These additional resources will be leverage by ctat-vif in addition to those provided as part of the standard CTAT genome library.
