@@ -90,6 +90,7 @@ The 'vif.virus.igvjs.html' provides an interactive igv-reports view, tabulating 
 
 <img src="images/virus_genome_view.png" alt="virus_genome_view" />
 
+>Note, the IGV html is limited to showing about 100x coverage of reads across the genome. To examine higher coverage and differences in coverage across the genome that exceed this cap, please load the viral-aligned bam file into desktop IGV and interrogate further.
 
 ## Questions, comments, etc?
 
