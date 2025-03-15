@@ -106,6 +106,9 @@ Our efforts related to building a Trinity Cancer Transcriptome Analysis Toolkit 
 <img src="http://img.youtube.com/vi/9ky5NwV45qY/0.jpg" 
 alt="Trinity CTAT on Youtube" width="240" height="180" border="10" /></a>
 
+# Reference
+
+"Pathogenic Viruses, Genome Integrations, and Viral::Human Chimeric Transcripts Detected by VirusIntegrationFinder Across >30k Human Tumor and Normal Samples". Brian J Haas, Anne Van Arsdale, Alexander Dobin, Maxwell Brown, Joshua Gould, Christophe Georgescu, Eleanor Agosta, Sylvain Baulande, Ismail Jamail, Maud Kamal, Ivan Bieche, Jack Lenz, Cristina Montagna, Aziz Al'Khafaji. [Preprint on BioRxiv, 2025 doi: https://doi.org/10.1101/2025.03.10.642430](https://www.biorxiv.org/content/10.1101/2025.03.10.642430v1)
 
 # Acknowledgements
 
