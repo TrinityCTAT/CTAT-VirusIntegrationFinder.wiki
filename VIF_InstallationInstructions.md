@@ -30,8 +30,8 @@ ctat-VIF could be run like so via Docker:
     docker run -v `pwd`:/data --rm trinityctat/ctat_vif \
         /usr/local/bin/ctat-vif \
         --sample_id ${sample_id} \
-        --left_fq /data/reads_1.fastq.gz \
-        --right_fq /data/reads_2.fastq.gz \
+        --left /data/reads_1.fastq.gz \
+        --right /data/reads_2.fastq.gz \
         --genome_lib_dir /data/ctat_genome_lib_build_dir \
         --outputdir ${sample_id}.ctat_vif_outdir
        
@@ -47,8 +47,8 @@ singularity exec -e -B `pwd` -B /path/to/ctat_genome_lib_build_dir \
         ctat_vif.v${version}.simg \
         /usr/local/bin/ctat-vif \
         --sample_id ${sample_id} \
-        --left_fq /data/reads_1.fastq.gz \
-        --right_fq /data/reads_2.fastq.gz \
+        --left /data/reads_1.fastq.gz \
+        --right /data/reads_2.fastq.gz \
         --genome_lib_dir /data/ctat_genome_lib_build_dir \
         --outputdir ${sample_id}.ctat_vif_outdir
        
