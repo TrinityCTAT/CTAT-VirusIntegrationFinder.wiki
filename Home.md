@@ -20,8 +20,8 @@ ctat-VIF requires as input Illumina NGS reads, which can be DNA-seq or RNA-seq, 
 The simplest execution would be:
 
 ```
-ctat-vif --left_fq reads_1.fastq \
-         --right_fq reads_2.fastq \
+ctat-vif --left reads_1.fastq \
+         --right reads_2.fastq \
          --sample_id my_sample_name \
          -O output_directory \
          --genome_lib_dir /path/to/ctat_genome_lib_dir 
