@@ -2,6 +2,20 @@
 
 >This assumes that you have already installed your chosen [CTAT Genome Library](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix).
 
+## Easiest: ctat_genome_lib_manager.py install-vif-lib
+
+The CTAT genome lib manager ([ctat-genome-lib-builder](https://github.com/TrinityCTAT/ctat-genome-lib-builder/wiki/Upgrading-and-Supplementing-an-Installed-CTAT-Genome-Lib), included with CTAT-VirusIntegrationFinder as a submodule, and with STAR-Fusion) downloads the current virus database, checks it, and builds the VIF/ resources in your genome lib. Run it with the CTAT-VirusIntegrationFinder image, which has the tools it needs (STAR, samtools, blastn, makeblastdb, bedtools):
+
+```
+singularity exec -e -B /path/to/your/ctat_genome_lib_build_dir -B /path/to/ctat-genome-lib-builder ctat_vif.simg \
+    /path/to/ctat-genome-lib-builder/util/ctat_genome_lib_manager.py install-vif-lib \
+    --genome_lib_dir /path/to/your/ctat_genome_lib_build_dir --CPU 8
+```
+
+It takes about an hour with 8 threads, about 40 GB of RAM, and 33 GB of disk for GRCh38. It can be rerun if interrupted and continues where it stopped. `ctat_genome_lib_manager.py status --genome_lib_dir ...` shows whether the VIF resources are installed.
+
+## Or: by hand
+
 Obtain our customized human virus database: [virus_db.nr.fasta](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/VIRUS_INSERTION_FINDING_LIB_SUPPLEMENT/virus_db.nr.fasta)
 
 Install the virus database into the CTAT genome library using the utility included in the CTAT-VirusIntegrationFinder software package like so:
